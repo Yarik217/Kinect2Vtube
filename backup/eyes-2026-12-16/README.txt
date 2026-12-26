@@ -1,0 +1,1 @@
+Backup of the full eye pipeline (engine window/gain/blink/hold, GUI sliders, calibration stage 2, config eyes section) before removing it per user request 16.12.2026: eyes go back to raw Kinect weights passthrough.

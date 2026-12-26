@@ -1,0 +1,39 @@
+{
+  "vts": {
+    "url": "ws://127.0.0.1:8001",
+    "appName": "KinectVTuber",
+    "pluginName": "KinectVTuber",
+    "pluginDeveloper": "KinectVTuber Project"
+  },
+  "send": {
+    "rateHz": 30,
+    "skipUnchanged": true,
+    "epsilon": 0.002
+  },
+  "smoothing": {
+    "alpha": 0.35,
+    "deadZone": 0.01
+  },
+  "calibration": {
+    "frames": 90
+  },
+  "parameters": [
+    { "channel": "HeadPitchDeg", "param": "FaceAngleY", "scale": 1, "offset": 0, "clamp": [-20, 20] },
+    { "channel": "HeadYawDeg", "param": "FaceAngleX", "scale": 1, "offset": 0, "clamp": [-30, 30] },
+    { "channel": "HeadRollDeg", "param": "FaceAngleZ", "scale": 1, "offset": 0, "clamp": [-90, 90] },
+    { "channel": "HeadX", "param": "FacePositionX", "scale": 5, "offset": 0, "clamp": [-15, 15] },
+    { "channel": "HeadY", "param": "FacePositionY", "scale": 5, "offset": 0, "clamp": [-15, 15] },
+    { "channel": "HeadZ", "param": "FacePositionZ", "scale": 5, "offset": 0, "clamp": [-10, 10] },
+    { "channel": "GazeX", "param": "EyeLeftX", "scale": 1, "offset": 0, "clamp": [-1, 1] },
+    { "channel": "GazeX", "param": "EyeRightX", "scale": 1, "offset": 0, "clamp": [-1, 1] },
+    { "channel": "GazeY", "param": "EyeLeftY", "scale": 1, "offset": 0, "clamp": [-1, 1] },
+    { "channel": "GazeY", "param": "EyeRightY", "scale": 1, "offset": 0, "clamp": [-1, 1] },
+    { "channel": "EyeLOpen", "param": "EyeOpenLeft", "scale": 1, "offset": 0, "clamp": [0, 1] },
+    { "channel": "EyeROpen", "param": "EyeOpenRight", "scale": 1, "offset": 0, "clamp": [0, 1] },
+    { "channel": "BrowLowerL", "param": "BrowLeftY", "scale": -1, "offset": 0.25, "clamp": [0, 1] },
+    { "channel": "BrowLowerR", "param": "BrowRightY", "scale": -1, "offset": 0.25, "clamp": [0, 1] },
+    { "channel": "MouthSmile", "param": "MouthSmile", "scale": 2.5, "offset": 0, "clamp": [0, 1] },
+    { "channel": "MouthOpen", "param": "MouthOpen", "scale": 2.5, "offset": 0, "clamp": [0, 1] },
+    { "channel": "CheekPuffL,CheekPuffR", "param": "CheekPuff", "func": "max", "scale": 3, "offset": 0, "clamp": [0, 1] }
+  ]
+}
